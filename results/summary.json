@@ -1,0 +1,234 @@
+{
+ "runs": [
+  {
+   "model": "gpt-4o",
+   "domain": "retail",
+   "traces": 460,
+   "tasks": 115,
+   "trials_per_task": {
+    "4": 115
+   },
+   "pass_rate_pct": 60.4,
+   "tasks_all_trials_pass_pct": 38.3,
+   "tasks_mixed_outcome": 49,
+   "tasks_mixed_outcome_pct": 42.6,
+   "gold_hash_reproduced": "306/306",
+   "reward_reproduced": 460,
+   "reward_reproduced_pct": 100.0,
+   "gold_fixture_sufficient_pct": 94.8,
+   "pass_rate_old_grader_pct": 60.4,
+   "pass_rate_current_grader_pct": 54.6,
+   "passes_that_fail_current_grader": 27,
+   "passes_that_fail_current_grader_pct": 9.7,
+   "worlds": {
+    "trace_time_full": {
+     "tool_calls": 3274,
+     "calls_matching_pct": 100.0,
+     "traces_with_divergence": 0,
+     "traces_with_divergence_pct": 0.0,
+     "median_first_divergence_call": null
+    },
+    "current_full": {
+     "tool_calls": 3274,
+     "calls_matching_pct": 88.1,
+     "traces_with_divergence": 389,
+     "traces_with_divergence_pct": 84.6,
+     "median_first_divergence_call": 2
+    },
+    "user_slice": {
+     "tool_calls": 3274,
+     "calls_matching_pct": 96.7,
+     "traces_with_divergence": 106,
+     "traces_with_divergence_pct": 23.0,
+     "median_first_divergence_call": 6.0
+    },
+    "gold_slice": {
+     "tool_calls": 3274,
+     "calls_matching_pct": 88.0,
+     "traces_with_divergence": 202,
+     "traces_with_divergence_pct": 43.9,
+     "median_first_divergence_call": 3.0
+    }
+   }
+  },
+  {
+   "model": "sonnet-3.5-new",
+   "domain": "retail",
+   "traces": 920,
+   "tasks": 115,
+   "trials_per_task": {
+    "8": 115
+   },
+   "pass_rate_pct": 69.2,
+   "tasks_all_trials_pass_pct": 35.7,
+   "tasks_mixed_outcome": 67,
+   "tasks_mixed_outcome_pct": 58.3,
+   "gold_hash_reproduced": "615/615",
+   "reward_reproduced": 920,
+   "reward_reproduced_pct": 100.0,
+   "gold_fixture_sufficient_pct": 94.8,
+   "pass_rate_old_grader_pct": 69.2,
+   "pass_rate_current_grader_pct": 61.0,
+   "passes_that_fail_current_grader": 76,
+   "passes_that_fail_current_grader_pct": 11.9,
+   "worlds": {
+    "trace_time_full": {
+     "tool_calls": 7086,
+     "calls_matching_pct": 100.0,
+     "traces_with_divergence": 0,
+     "traces_with_divergence_pct": 0.0,
+     "median_first_divergence_call": null
+    },
+    "current_full": {
+     "tool_calls": 7086,
+     "calls_matching_pct": 88.1,
+     "traces_with_divergence": 825,
+     "traces_with_divergence_pct": 89.7,
+     "median_first_divergence_call": 2
+    },
+    "user_slice": {
+     "tool_calls": 7086,
+     "calls_matching_pct": 98.6,
+     "traces_with_divergence": 84,
+     "traces_with_divergence_pct": 9.1,
+     "median_first_divergence_call": 3.0
+    },
+    "gold_slice": {
+     "tool_calls": 7086,
+     "calls_matching_pct": 88.1,
+     "traces_with_divergence": 418,
+     "traces_with_divergence_pct": 45.4,
+     "median_first_divergence_call": 4.0
+    }
+   }
+  },
+  {
+   "model": "gpt-4o",
+   "domain": "airline",
+   "traces": 200,
+   "tasks": 50,
+   "trials_per_task": {
+    "4": 50
+   },
+   "pass_rate_pct": 42.0,
+   "tasks_all_trials_pass_pct": 20.0,
+   "tasks_mixed_outcome": 26,
+   "tasks_mixed_outcome_pct": 52.0,
+   "gold_hash_reproduced": "182/182",
+   "reward_reproduced": 199,
+   "reward_reproduced_pct": 99.5,
+   "gold_fixture_sufficient_pct": 86.0,
+   "pass_rate_old_grader_pct": 42.5,
+   "pass_rate_current_grader_pct": 42.5,
+   "passes_that_fail_current_grader": 0,
+   "passes_that_fail_current_grader_pct": 0.0,
+   "worlds": {
+    "trace_time_full": {
+     "tool_calls": 1164,
+     "calls_matching_pct": 99.7,
+     "traces_with_divergence": 1,
+     "traces_with_divergence_pct": 0.5,
+     "median_first_divergence_call": 10
+    },
+    "current_full": {
+     "tool_calls": 1164,
+     "calls_matching_pct": 89.4,
+     "traces_with_divergence": 120,
+     "traces_with_divergence_pct": 60.0,
+     "median_first_divergence_call": 1.0
+    },
+    "user_slice": {
+     "tool_calls": 1164,
+     "calls_matching_pct": 85.0,
+     "traces_with_divergence": 61,
+     "traces_with_divergence_pct": 30.5,
+     "median_first_divergence_call": 3
+    },
+    "gold_slice": {
+     "tool_calls": 1164,
+     "calls_matching_pct": 71.6,
+     "traces_with_divergence": 110,
+     "traces_with_divergence_pct": 55.0,
+     "median_first_divergence_call": 2.0
+    }
+   }
+  },
+  {
+   "model": "sonnet-3.5-new",
+   "domain": "airline",
+   "traces": 400,
+   "tasks": 50,
+   "trials_per_task": {
+    "8": 50
+   },
+   "pass_rate_pct": 46.0,
+   "tasks_all_trials_pass_pct": 16.0,
+   "tasks_mixed_outcome": 32,
+   "tasks_mixed_outcome_pct": 64.0,
+   "gold_hash_reproduced": "363/363",
+   "reward_reproduced": 397,
+   "reward_reproduced_pct": 99.2,
+   "gold_fixture_sufficient_pct": 86.0,
+   "pass_rate_old_grader_pct": 46.8,
+   "pass_rate_current_grader_pct": 45.0,
+   "passes_that_fail_current_grader": 7,
+   "passes_that_fail_current_grader_pct": 3.7,
+   "worlds": {
+    "trace_time_full": {
+     "tool_calls": 2761,
+     "calls_matching_pct": 99.8,
+     "traces_with_divergence": 2,
+     "traces_with_divergence_pct": 0.5,
+     "median_first_divergence_call": 8.0
+    },
+    "current_full": {
+     "tool_calls": 2761,
+     "calls_matching_pct": 86.7,
+     "traces_with_divergence": 343,
+     "traces_with_divergence_pct": 85.8,
+     "median_first_divergence_call": 1
+    },
+    "user_slice": {
+     "tool_calls": 2761,
+     "calls_matching_pct": 85.6,
+     "traces_with_divergence": 147,
+     "traces_with_divergence_pct": 36.8,
+     "median_first_divergence_call": 4
+    },
+    "gold_slice": {
+     "tool_calls": 2761,
+     "calls_matching_pct": 67.6,
+     "traces_with_divergence": 285,
+     "traces_with_divergence_pct": 71.2,
+     "median_first_divergence_call": 2
+    }
+   }
+  }
+ ],
+ "pooled": {
+  "traces": 1980,
+  "task_model_pairs": 330,
+  "reward_reproduced_pct": 99.8,
+  "tasks_mixed_outcome_pct": 52.7,
+  "passes_that_fail_current_grader_pct": 9.3,
+  "trace_time_full_traces_with_divergence_pct": 0.2,
+  "trace_time_full_calls_matching_pct": 99.9,
+  "current_full_traces_with_divergence_pct": 84.7,
+  "current_full_calls_matching_pct": 88.0,
+  "user_slice_traces_with_divergence_pct": 20.1,
+  "user_slice_calls_matching_pct": 94.6,
+  "gold_slice_traces_with_divergence_pct": 51.3,
+  "gold_slice_calls_matching_pct": 82.8
+ },
+ "gold_slice_first_divergence_tool": {
+  "retail": {
+   "get_order_details": 478,
+   "list_all_product_types": 142
+  },
+  "airline": {
+   "get_reservation_details": 275,
+   "search_direct_flight": 83,
+   "search_onestop_flight": 37
+  }
+ }
+}
